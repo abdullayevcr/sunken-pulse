@@ -4,17 +4,17 @@ Sunken Pulse is a single-player voxel survival prototype for Android, built on L
 
 ## Download for Android
 
-- [Sunken Pulse 6.1.3 APK](https://github.com/abdullayevcr/sunken-pulse-luanti/releases/download/v6.1.3-sunken-pulse/Sunken-Pulse-6.1.3.apk)
-- [Release notes and game files](https://github.com/abdullayevcr/sunken-pulse-luanti/releases/tag/v6.1.3-sunken-pulse)
+- [Sunken Pulse 6.1.4 APK](https://github.com/abdullayevcr/sunken-pulse-luanti/releases/download/v6.1.4-sunken-pulse/Sunken-Pulse-6.1.4.apk)
+- [Release notes and game files](https://github.com/abdullayevcr/sunken-pulse-luanti/releases/tag/v6.1.4-sunken-pulse)
 
-Version 6.1.3 uses English for the menus, settings, item names, and gameplay messages. The APK targets ARM64 devices and declares Android 5.0 (API 21) as its minimum version.
+Version 6.1.4 uses English for the menus, settings, item names, gameplay messages, and Android loading screens and notifications. The APK targets ARM64 devices and declares Android 5.0 (API 21) as its minimum version.
 
-Download the APK and open it on your Android device. If prompted, allow the app you opened it with to install APKs. Version 6.1.3 uses the same package name and signing certificate as version 6.1.2.
+Download the APK and open it on your Android device. If prompted, allow the app you opened it with to install APKs. Version 6.1.4 uses the same package name and signing certificate as version 6.1.2.
 
 APK SHA-256
 
 ```text
-6aa1d865bd4f7b4bd60504325e126d9659c8420d7d2a583254297b2d00a97387
+09a2fbf8580dd1dac1a6c35b23e4baa40588eddaca5d0c824fb5976c62f49019
 ```
 
 ## Source and credits
