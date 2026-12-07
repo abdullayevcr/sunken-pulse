@@ -1,25 +1,28 @@
 # Sunken Pulse
 
-Sunken Pulse Android üçün voksel əsaslı sağqalma oyunu prototipidir. Oyun Luanti 5.18.0 mühərrikindən və Minetest Game bazasından istifadə edir. Oyunun davranışları Lua modları ilə idarə olunur.
+Sunken Pulse is a single-player voxel survival prototype for Android, built on Luanti 5.18.0 (formerly Minetest) and Minetest Game. Explore the world, scavenge supplies, craft equipment, and reinforce your shelter before nightfall.
 
-## Android üçün yüklə
+## Download for Android
 
-[Sunken Pulse 6.1.2 APK](Sunken-Pulse-6.1.2.apk)
+- [Sunken Pulse 6.1.3 APK](https://github.com/abdullayevcr/sunken-pulse-luanti/releases/download/v6.1.3-sunken-pulse/Sunken-Pulse-6.1.3.apk)
+- [Release notes and game files](https://github.com/abdullayevcr/sunken-pulse-luanti/releases/tag/v6.1.3-sunken-pulse)
 
-1. APK faylını Android cihazına endir.
-2. Faylı aç. Android icazə istəyərsə, faylı açdığın tətbiqə quraşdırma icazəsi ver və quraşdırmanı tamamla.
+Version 6.1.3 uses English for the menus, settings, item names, and gameplay messages. The APK targets ARM64 devices and declares Android 5.0 (API 21) as its minimum version.
 
-Paket 64 bit ARM (arm64-v8a) cihazları üçündür. Manifestdə minimum Android 5.0 (API 21) göstərilir.
+Download the APK and open it on your Android device. If prompted, allow the app you opened it with to install APKs. Version 6.1.3 uses the same package name and signing certificate as version 6.1.2.
 
-SHA-256
+APK SHA-256
 
 ```text
-07b8d19935421b64d9c0a74b8ef219245e2822ff2a55cc0669ee4b0ea0cac920
+6aa1d865bd4f7b4bd60504325e126d9659c8420d7d2a583254297b2d00a97387
 ```
 
-## Oyun faylları
+## Source and credits
 
-[Lua skriptləri və oyun resursları](Sunken-Pulse-6.1.2-assets-and-Lua.zip) APK daxilindəki resurs arxividir. Oyun məntiqi `games/sunken_pulse/mods/` qovluğundadır. Arxivdə mənbə qeydləri və lisenziya faylları da var.
-
-- [Luanti 5.18.0 mühərrikinin mənbə kodu](https://github.com/luanti-org/luanti/tree/5.18.0)
+- [Sunken Pulse Luanti fork](https://github.com/abdullayevcr/sunken-pulse-luanti)
+- [Luanti 5.18.0 engine source](https://github.com/luanti-org/luanti/tree/5.18.0)
 - [Minetest Game](https://github.com/luanti-org/minetest_game)
+
+The release archive includes the Lua scripts, textures, sound effects, and license notices packaged with the game. The survival mod is under `games/sunken_pulse/mods/pulse_survival/`.
+
+The original 6.1.2 APK and asset archive are retained here for reference.
